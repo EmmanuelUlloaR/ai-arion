@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta de Inventario Inteligente - Innoveu / Arion Dominicana</title>
+    <!-- Google Fonts: Outfit and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Top Header -->
+    <header class="main-header">
+        <div class="header-logo">
+            <!-- Innoveu Logo SVG (Enlarged) -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 70" width="240" height="48"
+                class="innoveu-logo-svg">
+                <!-- Interlocking chevron symbol -->
+                <path class="innoveu-symbol-left" d="M 15,10 H 40 L 65,35 H 90 L 115,60 H 90 L 65,35 H 40 L 15,10 Z" />
+                <path class="innoveu-symbol-right" d="M 65,10 H 90 L 115,35 H 65 L 90,60 H 65 L 40,35 H 90 L 65,10 Z" />
+                <!-- Text elements -->
+                <text x="130" y="38" class="innoveu-text-brand">INNOVEU</text>
+                <text x="130" y="55" class="innoveu-text-slogan">SIMPLIFICA. CREA. INNOVA.</text>
+            </svg>
+        </div>
+        <div class="header-nav">
+            <span class="slide-indicator">1 / 6</span>
+        </div>
+    </header>
+
+    <!-- Presentation Container -->
+    <main class="presentation-container">
+        <!-- Slide 1: Cover (Innoveu Branding) -->
+        <section class="slide active" id="slide-1" data-theme="dark">
+            <div class="slide-content cover-slide">
+                <div class="cover-logo-wrapper">
+                    <!-- Large Innoveu Logo for dark background -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 70" width="300" height="60"
+                        class="innoveu-logo-svg dark-bg-logo">
+                        <path class="innoveu-symbol-left"
+                            d="M 15,10 H 40 L 65,35 H 90 L 115,60 H 90 L 65,35 H 40 L 15,10 Z" />
+                        <path class="innoveu-symbol-right"
+                            d="M 65,10 H 90 L 115,35 H 65 L 90,60 H 65 L 40,35 H 90 L 65,10 Z" />
+                        <text x="130" y="38" class="innoveu-text-brand">INNOVEU</text>
+                        <text x="130" y="55" class="innoveu-text-slogan">SIMPLIFICA. CREA. INNOVA.</text>
+                    </svg>
+                </div>
+                <br>
+                <h1 class="cover-title">Plataforma Inteligente de Inventario y Gestión Comercial</h1>
+                <p class="cover-subtitle">Transformamos los datos de Arion en información estratégica para optimizar el
+                    inventario, fortalecer los canales comerciales y mejorar la toma de decisiones mediante inteligencia
+                    artificial.</p>
+
+                <div class="cover-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Preparado para:</span>
+                        <span class="meta-val">Arion Dominicana</span>
+                    </div>
+                    <div class="meta-divider"></div>
+                    <div class="meta-item">
+                        <span class="meta-label">Presentado por:</span>
+                        <span class="meta-val">Innoveu</span>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary start-btn" onclick="nextSlide()">
+                    Comenzar Presentación
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </div>
+            <div class="cover-bg-art">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+            </div>
+        </section>
+
+        <!-- Slide 2: El Gran Desafío (Dolores de inventario) -->
+        <section class="slide" id="slide-2" data-theme="light">
+            <div class="slide-content">
+                <div class="section-tag">El Desafío Comercial</div>
+                <h2 class="slide-title">¿Cuánto cuesta no pedir a tiempo?</h2>
+                <p class="slide-lead">Los sistemas de gestión tradicionales dependen de cálculos manuales o estáticos de
+                    inventario. Esto provoca ineficiencias financieras críticas en el día a día:</p>
+
+                <div class="challenges-grid">
+                    <div class="challenge-box">
+                        <div class="challenge-icon text-orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
+                        </div>
+                        <h3>Quiebres de Stock</h3>
+                        <p>Pérdida directa de ventas porque el producto no está disponible físicamente cuando el cliente
+                            o el vendedor lo solicitan.</p>
+                    </div>
+
+                    <div class="challenge-box">
+                        <div class="challenge-icon text-orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="9" y1="21" x2="9" y2="9"></line>
+                                <line x1="15" y1="21" x2="15" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3>Capital Inmovilizado</h3>
+                        <p>Comprar de más para evitar desabastecimientos congela el capital de trabajo en productos de
+                            baja rotación en el almacén.</p>
+                    </div>
+
+                    <div class="challenge-box">
+                        <div class="challenge-icon text-orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Punto de Reorden Estático</h3>
+                        <p>Los parámetros del ERP no se adaptan automáticamente a la estacionalidad de las ventas ni a
+                            los tiempos variables de los suplidores.</p>
+                    </div>
+                </div>
+
+                <div class="solution-highlight-bar">
+                    <strong>La Solución de Innoveu:</strong> Reemplazar la intuición y el cálculo fijo con un <b>Motor
+                        Predictivo de Inteligencia Artificial</b> que ajusta las existencias en tiempo real de forma
+                    segura.
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Solución 1 (Punto de Reorden Inteligente - Simulator) -->
+        <section class="slide" id="slide-3" data-theme="light">
+            <div class="slide-content layout-split">
+                <div class="split-info">
+                    <div class="section-tag">Solución 1</div>
+                    <h2 class="slide-title">Punto de Reorden Dinámico por IA</h2>
+                    <p class="slide-lead">El motor predictivo analiza el historial de ventas del ERP,
+                        identifica patrones de demanda futura y calcula dinámicamente cuándo comprar.</p>
+
+                    <div class="feature-bullets">
+                        <div class="bullet-item">
+                            <div class="bullet-num">✓</div>
+                            <div>
+                                <h4>Predicción Inteligente de Demanda</h4>
+                                <p>Anticipa picos estacionales (como festividades o fin de año) para reabastecer
+                                    inventario con antelación.</p>
+                            </div>
+                        </div>
+                        <div class="bullet-item">
+                            <div class="bullet-num">✓</div>
+                            <div>
+                                <h4>Ajuste por Lead Time de Suplidores</h4>
+                                <p>Si un suplidor tarda más en entregar debido a retrasos, la IA adelanta
+                                    automáticamente el punto de reorden.</p>
+                            </div>
+                        </div>
+                        <div class="bullet-item">
+                            <div class="bullet-num">✓</div>
+                            <div>
+                                <h4>Cero Quiebres, Menos Excesos</h4>
+                                <p>Mantiene el stock de seguridad en niveles óptimos, liberando capital
+                                    atrapado en almacén.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="split-visual">
+                    <div class="visual-container">
+                        <!-- Toggle Controls for Simulator -->
+                        <div class="simulator-toggle">
+                            <button class="sim-btn active" id="sim-btn-traditional"
+                                onclick="toggleSimulator('traditional')">Reorden Tradicional (ERP)</button>
+                            <button class="sim-btn" id="sim-btn-ai" onclick="toggleSimulator('ai')">Reorden Predictivo
+                                (IA)</button>
+                        </div>
+
+                        <!-- Interactive SVG Simulator Graph -->
+                        <div class="simulator-graph-wrapper">
+                            <svg viewBox="0 0 400 200" class="sim-svg-graph">
+                                <!-- Grid Lines -->
+                                <line x1="40" y1="20" x2="40" y2="180" stroke="#CBD5E1" stroke-width="1.5" />
+                                <line x1="40" y1="180" x2="380" y2="180" stroke="#CBD5E1" stroke-width="1.5" />
+
+                                <!-- Y Axis Label -->
+                                <text x="15" y="100" transform="rotate(-90,15,100)" font-family="sans-serif"
+                                    font-size="9" fill="#94A3B8" text-anchor="middle">NIVEL DE STOCK</text>
+                                <!-- X Axis Label -->
+                                <text x="210" y="195" font-family="sans-serif" font-size="9" fill="#94A3B8"
+                                    text-anchor="middle">TIEMPO (MESES Y TEMPORADAS)</text>
+
+                                <!-- Traditional Flat Reorder Point (Fixed Line) -->
+                                <g id="group-traditional-lines">
+                                    <!-- Flat line -->
+                                    <line x1="40" y1="100" x2="380" y2="100" stroke="#EF4444" stroke-width="2"
+                                        stroke-dasharray="4,4" />
+                                    <text x="320" y="92" font-family="sans-serif" font-size="8" font-weight="bold"
+                                        fill="#EF4444">Reorden Fijo</text>
+
+                                    <!-- Stock trajectory (Traditional - drops into stockout due to season peak) -->
+                                    <path
+                                        d="M 40,40 L 100,100 L 120,70 L 180,130 L 220,180 L 250,180 L 270,120 L 330,80 L 380,40"
+                                        fill="none" stroke="#64748B" stroke-width="3" />
+                                    <!-- Alert marker for stockout -->
+                                    <circle cx="220" cy="180" r="7" fill="#EF4444" />
+                                    <text x="220" y="165" font-family="sans-serif" font-size="8" font-weight="bold"
+                                        fill="#EF4444" text-anchor="middle">¡QUIEBRE DE STOCK!</text>
+                                </g>
+
+                                <!-- AI Dynamic Reorder Point (Adapts to peak) -->
+                                <g id="group-ai-lines" class="hidden">
+                                    <!-- Dynamic reorder line -->
+                                    <path d="M 40,110 Q 140,80 200,50 T 320,110 T 380,110" fill="none" stroke="#0080FF"
+                                        stroke-width="2" stroke-dasharray="4,4" />
+                                    <text x="140" y="65" font-family="sans-serif" font-size="8" font-weight="bold"
+                                        fill="#0080FF">Reorden Inteligente (IA)</text>
+
+                                    <!-- Optimized stock trajectory (Reorders earlier during seasonal peaks, avoids stockout) -->
+                                    <path
+                                        d="M 40,40 L 100,100 L 120,70 L 160,110 L 210,50 L 250,70 L 290,110 L 340,40 L 380,50"
+                                        fill="none" stroke="#0D3370" stroke-width="3" />
+                                    <!-- Safe restock marker -->
+                                    <circle cx="160" cy="110" r="7" fill="#10B981" />
+                                    <text x="160" y="95" font-family="sans-serif" font-size="8" font-weight="bold"
+                                        fill="#10B981" text-anchor="middle">Pedido Sugerido</text>
+
+                                    <!-- Safe restock marker 2 -->
+                                    <circle cx="290" cy="110" r="7" fill="#10B981" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="sim-caption" id="sim-caption-text">
+                            En el modelo tradicional, el punto de reorden es una línea fija. Durante un pico de demanda
+                            alta (temporada), el stock se agota antes de recibir el pedido del proveedor, ocasionando
+                            pérdidas de ventas.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Solución 2 (Asistentes de IA para Compras y Ventas) -->
+        <section class="slide" id="slide-4" data-theme="light">
+            <div class="slide-content">
+                <div class="section-tag">Solución 2</div>
+                <h2 class="slide-title">Asistentes Inteligentes en Operaciones</h2>
+                <p class="slide-lead">La solución no solo predice, sino que interactúa con tu equipo y clientes
+                    para automatizar tareas repetitivas y salvar oportunidades comerciales.</p>
+
+                <div class="operations-split">
+                    <!-- Procurement Assistant -->
+                    <div class="op-box">
+                        <div class="op-header text-navy">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                            Asistente de Compras (BackOffice)
+                        </div>
+                        <p class="op-desc">Ayuda al encargado de compras a generar órdenes automáticas en base a las
+                            predicciones del punto de reorden.</p>
+
+                        <div class="mock-chat-box">
+                            <div class="chat-row bot">
+                                <div class="chat-bubble">
+                                    Hola. He detectado que <strong>3 productos</strong> alcanzarán su punto de reorden
+                                    en los próximos 7 días debido a un incremento de demanda.
+                                </div>
+                            </div>
+                            <div class="chat-row user">
+                                <div class="chat-bubble">¿Cuáles son y qué sugieres comprar?</div>
+                            </div>
+                            <div class="chat-row bot">
+                                <div class="chat-bubble">
+                                    1. <strong>Laptop Pro M4</strong>: Comprar 80 uds (Suplidor A, demora 5 días).<br>
+                                    2. <strong>Celular S26</strong>: Comprar 150 uds (Suplidor B, demora 4 días).<br>
+                                    ¿Deseas que genere los borradores de Órdenes de Compra en el ERP?
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sales/Alternatives Assistant -->
+                    <div class="op-box">
+                        <div class="op-header text-orange">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                            Ventas Inteligentes (Portal & Chatbot)
+                        </div>
+                        <p class="op-desc">Si un producto se agota inevitablemente, la IA analiza características
+                            semánticas para ofrecer un sustituto equivalente y retener al comprador.</p>
+
+                        <div class="mock-chat-box">
+                            <div class="chat-row user">
+                                <div class="chat-bubble">Busco la Laptop Pro M4 de 16GB.</div>
+                            </div>
+                            <div class="chat-row bot">
+                                <div class="chat-bubble font-red">
+                                    Disculpa, ese modelo está temporalmente agotado (disponible en 5 días).
+                                </div>
+                            </div>
+                            <div class="chat-row bot">
+                                <div class="chat-bubble font-green">
+                                    Sin embargo, te sugiero la **Laptop UltraBook X15** disponible hoy. Cuenta con el
+                                    mismo procesador y RAM, y tiene un 5% de descuento adicional. ¿Te gustaría ver los
+                                    detalles?
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Arquitectura y Seguridad de Datos -->
+        <section class="slide" id="slide-5" data-theme="light">
+            <div class="slide-content layout-split">
+                <div class="split-info">
+                    <div class="section-tag">Seguridad y Respaldo</div>
+                    <h2 class="slide-title">Arquitectura Confiable e Integración Pasiva</h2>
+                    <p class="slide-lead">La plataforma se conecta de forma pasiva a tu ERP. Esto garantiza que la
+                        información de Arion esté protegida y disponible en todo momento sin arriesgar tu base de datos
+                        central.</p>
+
+                    <div class="feature-bullets">
+                        <div class="bullet-item">
+                            <div class="bullet-num">✓</div>
+                            <div>
+                                <h4>Aislamiento del ERP Local</h4>
+                                <p>Tu SQL Server nunca se expone a Internet. Las consultas se realizan sobre la nube de
+                                    Neon, protegiendo tus datos clave de accesos maliciosos.</p>
+                            </div>
+                        </div>
+                        <div class="bullet-item">
+                            <div class="bullet-num">✓</div>
+                            <div>
+                                <h4>Conexión Cifrada y Segura</h4>
+                                <p>Sincronización mediante canales cifrados seguros (VPN / TLS / IP Permitidas)
+                                    ejecutados en segundo plano.</p>
+                            </div>
+                        </div>
+                        <div class="bullet-item">
+                            <div class="bullet-num">✓</div>
+                            <div>
+                                <h4>Alta Disponibilidad Operativa</h4>
+                                <p>Si la sincronización se detiene o el ERP local se apaga, las aplicaciones (Portal y
+                                    Chatbot) siguen funcionando normalmente con los datos de la última carga exitosa.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="split-visual">
+                    <div class="visual-container">
+                        <!-- CSS/SVG Flow showing passive connection security -->
+                        <div class="security-diagram">
+                            <div class="sec-node">
+                                <div class="sec-icon erp-color">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                        <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                                    </svg>
+                                </div>
+                                <span>ERP Local</span>
+                                <small>SQL Server</small>
+                            </div>
+
+                            <div class="sec-connector secure-pipe">
+                                <span>VPN Cifrada</span>
+                                <div class="pipe-arrow"></div>
+                            </div>
+
+                            <div class="sec-node">
+                                <div class="sec-icon cloud-color">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                                    </svg>
+                                </div>
+                                <span>Neon PostgreSQL</span>
+                                <small>Cloud Segura</small>
+                            </div>
+
+                            <div class="sec-connector web-traffic">
+                                <span>SSL / HTTPS</span>
+                                <div class="pipe-arrow"></div>
+                            </div>
+
+                            <div class="sec-node">
+                                <div class="sec-icon user-color">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                </div>
+                                <span>Canales / Ventas</span>
+                                <small>Portal Web / Chatbot</small>
+                            </div>
+                        </div>
+
+                        <div class="security-badge-bar">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981"
+                                stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            Privacidad garantizada: No compartimos datos confidenciales de inventario con modelos de
+                            lenguaje públicos.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Nuestros Productos (Commercial Ecosystem) -->
+        <section class="slide" id="slide-6" data-theme="light">
+            <div class="slide-content">
+                <div class="section-tag">Nuestras Soluciones</div>
+                <h2 class="slide-title">La Plataforma de Negocio Digital</h2>
+                <p class="slide-lead">Un ecosistema integrado que conecta los datos de tu ERP con herramientas
+                    orientadas al incremento de ventas y la eficiencia operativa.</p>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-item-card">
+                        <div class="product-icon text-navy">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h4>Portal de Ventas E-Commerce</h4>
+                        <p>Catálogo web responsivo y rápido. Tus clientes corporativos o finales pueden ver las
+                            existencias actuales de forma fidedigna e iniciar compras las 24 horas del día.</p>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-item-card">
+                        <div class="product-icon text-orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 3v18h18"></path>
+                                <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+                            </svg>
+                        </div>
+                        <h4>Dashboard de Salud de Stock</h4>
+                        <p>Pantalla gerencial sencilla con indicadores clave (Días de cobertura de inventario, Tasa de
+                            rotación, Índice de Quiebres y Alertas de Reorden Inminente).</p>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-item-card">
+                        <div class="product-icon text-navy">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h4>Agente Inteligente de Canales</h4>
+                        <p>Chatbot corporativo (Web, WhatsApp) capaz de responder preguntas complejas sobre
+                            especificaciones de productos y gestionar cotizaciones directamente conectando con la IA.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Roadmap del Proyecto & ROI (Closing with Innoveu) -->
+        <section class="slide" id="slide-7" data-theme="dark">
+            <div class="slide-content conclusion-slide">
+
+
+                <h2 class="slide-title">Implementación Tentativa</h2>
+                <p class="slide-lead">Cinco fases secuenciales enfocadas en la entrega rápida de valor.</p>
+
+                <div class="roadmap-commercial">
+                    <div class="roadmap-c-box">
+                        <div class="rc-num">1</div>
+                        <h5>Diagnóstico & Conexión</h5>
+                        <p>Extracción inicial del ERP SQL Server para mapear el comportamiento histórico de las ventas
+                            de forma segura.</p>
+                    </div>
+                    <div class="roadmap-c-box">
+                        <div class="rc-num">2</div>
+                        <h5>Modelo Predictivo</h5>
+                        <p>Entrenamiento del algoritmo de IA para calcular los puntos de reorden óptimos considerando
+                            estacionalidad del negocio.</p>
+                    </div>
+                    <div class="roadmap-c-box">
+                        <div class="rc-num">3</div>
+                        <h5>Dashboard de Stock</h5>
+                        <p>Puesta en marcha del panel del BackOffice con las alertas dinámicas de reorden y alertas de
+                            rotación de stock.</p>
+                    </div>
+                    <div class="roadmap-c-box">
+                        <div class="rc-num">4</div>
+                        <h5>Portal & Canales IA</h5>
+                        <p>Despliegue del portal público y habilitación del chatbot para salvar ventas y resolver
+                            preguntas técnicas.</p>
+                    </div>
+                    <div class="roadmap-c-box">
+                        <div class="rc-num">5</div>
+                        <h5>Lanzamiento & Acompañamiento</h5>
+                        <p>Capacitación del personal de compras y ventas para asegurar la adopción y medir el retorno de
+                            la inversión.</p>
+                    </div>
+                </div>
+
+                <div class="closing-cta">
+                    <h3>¿Comenzamos la transformación digital con Innoveu?</h3>
+                    <p>Permite que la IA trabaje proactivamente para evitar ventas perdidas y reducir costos de
+                        almacenamiento.</p>
+                    <button class="btn btn-secondary" onclick="goToSlide(1)">Volver a Inicio</button>
+                </div>
+            </div>
+            <div class="cover-bg-art">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Controls -->
+    <footer class="presentation-footer">
+        <div class="footer-controls">
+            <button class="nav-arrow-btn" id="prev-btn" onclick="prevSlide()" aria-label="Anterior diapositiva">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+            </button>
+
+            <div class="nav-dots">
+                <span class="dot-indicator active" onclick="goToSlide(1)" title="Portada"></span>
+                <span class="dot-indicator" onclick="goToSlide(2)" title="El Desafío"></span>
+                <span class="dot-indicator" onclick="goToSlide(3)" title="Punto de Reorden IA"></span>
+                <span class="dot-indicator" onclick="goToSlide(4)" title="Asistentes Inteligentes"></span>
+                <span class="dot-indicator" onclick="goToSlide(5)" title="Arquitectura y Seguridad"></span>
+                <span class="dot-indicator" onclick="goToSlide(6)" title="Nuestras Soluciones"></span>
+                <span class="dot-indicator" onclick="goToSlide(7)" title="Roadmap & ROI"></span>
+            </div>
+
+            <button class="nav-arrow-btn" id="next-btn" onclick="nextSlide()" aria-label="Siguiente diapositiva">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </button>
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar" id="footer-progress-bar"></div>
+        </div>
+    </footer>
+
+    <!-- Keyboard navigation hint -->
+    <div class="kb-hint">Usa las flechas &larr; &rarr; o la barra espaciadora para navegar</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
